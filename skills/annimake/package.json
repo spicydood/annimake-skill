@@ -1,0 +1,13 @@
+{
+  "name": "annimake",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "description": "Kit for the /annimake skill: cel-shaded, ink-lined three.js figures of any object",
+  "dependencies": {
+    "animejs": "4.5.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.64.1",
+    "three": "0.187.0"
+  }
+}
